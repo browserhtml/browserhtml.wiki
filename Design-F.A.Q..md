@@ -1,0 +1,3 @@
+1. **Q**: How does derived state is computed and where.
+   
+   **A**: In general if state can be computed out of the existing fields it's best to do so in the render function. The best place in terms of component hierarchy it's best to compute derived state at the level where state is going to be used. If two different components depend on same derived state then computation of it is best put at the first common ancestor and then passed down the flow. 
