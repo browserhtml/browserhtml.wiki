@@ -40,3 +40,11 @@ You can also find out why certain component were re-rendered by executing `requi
 #### **Q**: How does derived state is computed and where ?
    
 **A**: In general if state can be computed out of the existing fields it's best to do so in the render function. The best place in terms of component hierarchy it's best to compute derived state at the level where state is going to be used. If two different components depend on same derived state then computation of it is best put at the first common ancestor and then passed down the flow. 
+
+#### **Q**: Why `.set`, `.push` or `.update` does not change my structure ?
+
+**A**: All the application state is represented via immutable structures from [immutable.js](http://facebook.github.io/immutable-js/) any update operation returns new value without mutating existing one, similar to how operation on strings create new strings instead of changing existing one. Cursors to immutable structures are used to notify root component about updates that will trigger new render with an updated value.
+
+#### **Q**: Can I inspect current state ?
+
+**A**: `window.state` can be inspected to see currently rendered state in form of immutable map. Although immutable data does not have obvious structure (which would prevent most optimisations), there for inspecting `window.state.toJSON()` may be a better option for a quick look at the state.
