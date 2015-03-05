@@ -11,6 +11,25 @@
 
 **A**: Since only components who's inputs have changed will be re-triggered on updates, best way to avoid useless re-renders is to pass only parts of the state that component needs to generate a DOM, any extra state will cause component to re-render if that state changes.
 
+#### **Q**: How do update state that I don't need to render ?
+
+**A**: Components can take a second argument, changes to which do not re-trigger component. There for you could pass in event handlers from the parent competent with access to that piece of state to modify it:
+
+```js
+const LikeButton = Component((root) => {
+  const label = root.get('liked') ? 'like' : `haven't liked`;
+  return DOM.p({}, [
+     DOM.span(null, label), 
+     Button(root.cursor('button'), {
+       onClick: (_) => root.update('liked', x => !x)
+     })
+  ]);
+});
+```
+
+As you may notice `LikeButton` will be re-rendered every time `root` cursor updates, which is where we create new `onClick` event listener, but still `Button` will only be re-triggered if `root.button` updates since event handlers
+were passed as second argument changes to which do not re-trigger component. 
+
 #### **Q**: How do I know what is being re-rendered ?
 
 **A**: You can execute `require('omniscient').debug()` ([see docs](http://omniscientjs.github.io/api/01-omniscient-api-reference/#omniscientdebugpattern) on more details) after that you should see console output like this one:
