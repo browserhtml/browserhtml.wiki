@@ -60,6 +60,10 @@ You can also find out why certain component were re-rendered by executing `requi
    
 **A**: In general if state can be computed out of the existing fields it's best to do so in the render function. The best place in terms of component hierarchy it's best to compute derived state at the level where state is going to be used. If two different components depend on same derived state then computation of it is best put at the first common ancestor and then passed down the flow. 
 
+#### **Q**: How to avoid recomputing derived state on each update ?
+
+**A**: If component generating derived state tracks big chunk of state you wind up computing derived state over and over even if input to computation function has not changed. Although such computations can be optimised to short cirquit if it's repeatedly given an equal input. You can use `require('omniscient').cached(compute)` API to decorate computation function in order to cache last input & output of the computation, that will reduce eliminate computation costs for repeated calls with same arguments.
+
 #### **Q**: Why `.set`, `.push` or `.update` does not change my structure ?
 
 **A**: All the application state is represented via immutable structures from [immutable.js](http://facebook.github.io/immutable-js/) any update operation returns new value without mutating existing one, similar to how operation on strings create new strings instead of changing existing one. Cursors to immutable structures are used to notify root component about updates that will trigger new render with an updated value.
