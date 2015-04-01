@@ -1,6 +1,6 @@
 ### Prerequisites
 
-1. Build Graphene
+1. [Build Graphene](https://github.com/mozilla/browser.html/wiki/How-to-build-graphene)
 2. Check out https://github.com/mozilla/browser.html
 
 ### Running locally (Mac)
