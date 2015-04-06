@@ -1,5 +1,6 @@
 Components hierarchy:
 
+```
 - Main
   - Navbar
     - WindowControls
@@ -10,7 +11,7 @@ Components hierarchy:
     - [Preview]
   - SuggestionsBox
     - [Suggestion]
-  - Deck
+  - WebViewBox
     - WebView
       - iframe src=dashboard.html
     - WebView
@@ -18,6 +19,22 @@ Components hierarchy:
     - WebView
       - iframe
     - ...
-  - BannerBox     // container for banners, like "update available"
+  - BannerBox
      - [banner]
   - Veil
+```
+
+**Main**: top level container. Could be `<body>`, but I'm not sure we can rewrite `<body>` as a React component;
+**Navbar**: the header of the browser. Doesn't overlap with content;
+**WindowControls**: Maximize, minimize and close buttons. style and position depends on the OS;
+**LocationBar**: Where the url and title of the page are displayed. It's editable;
+**ProgressBar**: show the loading progress of a page;
+**PreviewBox**: Contains several **Preview**;
+**Preview**: show a preview of a page (can include screenshot, favicon, page title, close button, ...)
+**SuggestionsBox**: Contains several **Suggestion**;
+**Suggestion**: a URL or search suggestion. Equivalent of Awesomebar panel item in Firefox;
+**WebViewBox**: A deck of **WebView**. First **WebView** is *dashboard.html*;
+**WebView**: actual page. It's a mozbrowser iframe wrapper;
+**BannerBox**: Contains several **Banner**;
+**Banner**: Message for the user. For example: "Update available. Click";
+**Veil**: A dark veil covering the **WebViewBox**.
