@@ -1,8 +1,12 @@
-**WIP!**
+Components hierarchy:
 
-Components:
+* a
+* * b
+* * * c
+
+
 ```
-- main            // height: 100vh + var(navbarHeight)
+- Main
   - Navbar
     - WindowControls
     - LocationBar
