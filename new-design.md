@@ -1,25 +1,26 @@
 **WIP!**
 
+Components:
 ```
-body  // height: 100vh + var(navbarHeight)
-  - banners // 
-     - [banner]
-  - veil
-  - navbar
-    - progressbar
-    - window controls
-    - locationbar
+- main            // height: 100vh + var(navbarHeight)
+  - Navbar
+    - WindowControls
+    - LocationBar
        - buttons & input
-  - previewbox
-    - [preview]
-  - suggestionsbox
-    - [suggestion]
-  - deck
-    - viewer
+    - ProgressBar
+  - PreviewBox
+    - [Preview]
+  - SuggestionsBox
+    - [Suggestion]
+  - Deck
+    - WebView
       - iframe src=dashboard.html
-    - viewer
+    - WebView
       - iframe
-    - viewer
+    - WebView
       - iframe
     - ...
+  - BannerBox     // container for banners, like "update available"
+     - [banner]
+  - Veil
 ```
