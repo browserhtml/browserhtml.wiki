@@ -33,7 +33,7 @@ Components hierarchy:
 - **Preview**: show a preview of a **WebView** (can include screenshot, favicon, page title, close button, ...);
 - **SuggestionsBox**: Contains several **Suggestion**;  Covers content. Doesn't cover navbar;
 - **Suggestion**: a URL or search suggestion. Equivalent of Awesomebar panel item in Firefox;
-- **WebViewBox**: A deck of **WebView**. First **WebView** is *dashboard.html*. Height is 100vh, forcing the **Main** to be scrollable by the height of the **Navbar**;
+- **WebViewBox**: A deck of **WebView**. Height is 100vh, forcing the **Main** to be scrollable by the height of the **Navbar**. Note: First **WebView** is *dashboard.html*, which is positioned in a way that it's displayed below the **Navbar**;
 - **WebView**: actual page. It's a mozbrowser iframe wrapper;
 - **BannerBox**: Contains several **Banner**;
 - **Banner**: Message for the user. For example: "Update available. Click";
