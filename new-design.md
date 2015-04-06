@@ -1,11 +1,5 @@
 Components hierarchy:
 
-* a
-* * b
-* * * c
-
-
-```
 - Main
   - Navbar
     - WindowControls
@@ -27,4 +21,3 @@ Components hierarchy:
   - BannerBox     // container for banners, like "update available"
      - [banner]
   - Veil
-```
