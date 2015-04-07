@@ -7,19 +7,21 @@ hg clone https://hg.mozilla.org/projects/larch
 cd larch
 ```
 
-Create ```.mozconfig``` file with
+Create ```mozconfig``` file:
 ```
-mk_add_options MOZ_OBJDIR=@TOPSRCDIR@/obj-@CONFIG_GUESS@
-mk_add_options MOZ_MAKE_FLAGS="-j4" # (replace 4 with your number of CPUs)
-ac_add_options --enable-application=b2g/graphene
+echo 'ac_add_options --enable-application=b2g/graphene' > mozconfig
 ```
 
 See https://developer.mozilla.org/en-US/docs/Mozilla/Developer_guide/Build_Instructions for details.
 
-Run
+Build:
 ```
-make # Go grab a coffee, this might take some time
-cp -r obj-x86_64-apple-darwin14.1.0/dist/B2G.app /Applications/
+./mach build
+```
+
+Run:
+```
+./mach run --start-manifest http://localhost:6060/manifest.webapp
 ```
 
 You can now follow Setup instructions at https://github.com/mozilla/browser.html .
