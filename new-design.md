@@ -41,7 +41,72 @@
 
 # State:
 
-```json
+```js
+{
 
+  isDocumentFocused: false,
 
+  updates: {
+    app: true,
+    runtime: true
+  },
+
+  locationBar: {
+    value: "foo",
+    isFocused: true,
+    selection: {
+      start: 14, // Int
+      end: 14, // Int
+      direction: "forward"
+    }
+  },
+
+  suggestions: {
+    selected: 42, // Int
+    entries: [{type: "history",
+               href: "http://google.com",
+               text: "google"}]
+  },
+
+  webviews: [{
+
+    // No readyState.
+
+    id: "0db06e68-d34e-4ea2-b6a7-e2a3f4fb2532",
+
+    canGoForward: false,
+    canGoBack: false,
+
+    // Not sure about that. Will need to be reset immediatly.
+    goBack: true,
+    goForward: false,
+
+    isFocused: false,
+    isSelected: false,
+
+    isPreviewSelected: false,
+    thumbnail: "blob:http://localhost:6060/c1da3271-5d10-8148-98fa-70c3d6f66844",
+
+    isLoading: false,
+    progress: 0.81 // float between 0 and 1
+
+    startLoadingTime: 1361.19,  // -1 by default
+    connectedTime: 5432.42,     // -1 if not connected
+    endLoadingTime: 7848.43,    // -1 if not loaded
+
+    userinput: "foo",
+    url: "https://www.reddit.com/",
+    title: "reddit: the front page of the internet",
+
+    securityState: SECURITY_STATE_*, // can be SECURITY_STATE_BROKEN, SECURITY_STATE_SECURE or SECURITY_STATE_UNSECURE.
+    securityExtendedValidation: false,
+
+    zoom: 1, // float
+    contentOverflows: true,
+
+    isPrivileged: false,       // about:* pages
+    contentBelowTopBar: false, // For dashboard or any webview that needs to be below the topbar
+  }],
+
+}
 ```
