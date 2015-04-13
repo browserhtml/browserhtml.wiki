@@ -2,7 +2,7 @@
 
 ```
 - Main
-  - TopBar
+  - WindowBar
     - WindowControls
     - LocationBar
        - buttons & input
@@ -25,7 +25,7 @@
 ```
 
 - **Main**: top level container. Could be `<body>`, but I'm not sure we can rewrite `<body>` as a React component. Height: `100vh`. Its content will overflow. It uses `scrollgrab=true` to scroll first;
-- **TopBar**: the header of the browser. Doesn't overlap with content. Use 2 snap-points (`top:0` & `bottom:0`);
+- **WindowBar**: the header of the browser. Doesn't overlap with content. Use 2 snap-points (`top:0` & `bottom:0`);
 - **WindowControls**: Maximize, minimize and close buttons. style and position depend on the OS;
 - **LocationBar**: Where the url and title of the page are displayed. It's editable;
 - **ProgressBar**: show the loading progress of a page;
@@ -105,7 +105,7 @@
     contentOverflows: true,
 
     isPrivileged: false,       // about:* pages
-    contentBelowTopBar: false, // For dashboard or any webview that needs to be below the topbar
+    contentBelowWindowBar: false, // For dashboard or any webview that needs to be below the WindowBar
   }],
 
 }
