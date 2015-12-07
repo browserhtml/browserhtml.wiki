@@ -1,12 +1,6 @@
 Since Graphene is being built directly into Servo, building it is easy.
 
-## Build
-
-[Build Servo](https://github.com/servo/servo#prerequisites)
-
-Then spin up a demo server
-
-## Run
+First, [Build Servo](https://github.com/servo/servo#prerequisites). Nothing special here.
 
 To run Servo in Graphene mode:
 
