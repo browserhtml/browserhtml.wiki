@@ -29,4 +29,4 @@ You can now follow Setup instructions at https://github.com/mozilla/browser.html
 
 ## Nightly Builds
 
-Gecko Graphene is part of `mozilla/central`. Nighly builds are being worked on ([bug 1218589](https://bugzilla.mozilla.org/show_bug.cgi?id=1218589).
+Gecko Graphene is part of `mozilla/central`. Nighly builds are being worked on ([bug 1218589](https://bugzilla.mozilla.org/show_bug.cgi?id=1218589)).
