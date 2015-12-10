@@ -1,4 +1,4 @@
-`perspective-ui` is our 3rd working prototype UI. It's the result of a few hundred rounds of concepting, design iteration and prototyping. It was preceded by [[tabstrip-ui]] and [[synthesis-ui]].
+`perspective-ui` is our 3rd dogfoodable prototype UI. It's the result of a few hundred rounds of concepting, design iteration and prototyping. It was preceded by [[tabstrip-ui]] and [[synthesis-ui]].
 
 ## Design principles
 
