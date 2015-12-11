@@ -13,3 +13,16 @@ Contributions to Servo or its dependencies should be made in the form of GitHub 
 ### Conduct
 
 We follow the [Rust Code of Conduct](https://www.rust-lang.org/conduct.html).
+
+## Github Issues
+
+* For issues tagged [graphene (servo)](https://github.com/mozilla/browser.html/labels/graphene%20%28servo%29). If the issue is with Servo, [file in Servo repository](https://github.com/servo/servo/issues/).
+* For issues tagged [graphene (gecko)](https://github.com/mozilla/browser.html/labels/graphene%20%gecko%29). Triage and file in Bugzilla. When filed, post a link to issue and close.
+
+A few other things:
+
+* We try to make implicit decision-making explicit.
+* [We ask ourselves "why"](https://en.wikipedia.org/wiki/5_Whys).
+* We try to be pragmatic.
+* We take an iterative approach to engineering and design. The smaller the iteration loop, the faster and cheaper we can learn what works.
+* We don't use the term "polish". It implies that quality is an afterthought.
