@@ -22,23 +22,6 @@ Create a `mozconfig` file in the source directory, with the following:
     mk_add_options MOZ_OBJDIR=@TOPSRCDIR@/obj.graphene.noindex
     ac_add_options --enable-application=b2g/graphene
 
-Before building, apply this change:
-```
-diff --git a/b2g/graphene/app.mozbuild b/b2g/graphene/app.mozbuild
-index 0985b61..fc3037c 100644
---- a/b2g/graphene/app.mozbuild
-+++ b/b2g/graphene/app.mozbuild
-@@ -14,4 +14,4 @@ DIRS += [
- ]
-
- # Add the defaults settings.
--FINAL_TARGET_FILES.defaults += [ 'b2g/graphene/settings.json' ]
-+FINAL_TARGET_FILES.defaults += [ 'settings.json' ]
-```
-
-… otherwise it won't work. I will file a bug.
-
-
 Then:
 
     ./mach build # will take a long time
