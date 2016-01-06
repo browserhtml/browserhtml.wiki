@@ -1,3 +1,4 @@
+- [[FAQ]]
 - [Contributing](https://github.com/mozilla/browser.html/blob/master/CONTRIBUTING.md)
   - [[Building Graphene (Gecko flavor)]]
   - [[Building Graphene (Servo flavor)]]
