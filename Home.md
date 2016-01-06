@@ -1,3 +1,2 @@
-Welcome to the Browser.html wiki!
-
-- [[Contributing]] 
+- [Contributing](https://github.com/mozilla/browser.html/blob/master/CONTRIBUTING.md)
+- [[Meetings]]
