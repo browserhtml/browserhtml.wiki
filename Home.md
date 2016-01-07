@@ -1,5 +1,6 @@
 - [[FAQ]]
 - [Contributing](https://github.com/mozilla/browser.html/blob/master/CONTRIBUTING.md)
+  - [[Hacking Browser.html]]
   - [[Building Graphene (Gecko flavor)]]
   - [[Building Graphene (Servo flavor)]]
   - [[perspective-ui]]
