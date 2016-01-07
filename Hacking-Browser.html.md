@@ -9,9 +9,3 @@ Hit `f12` (`fn f12` on Mac laptop keyboards) to open the developer settings pane
 Next, open WebIDE in Firefox and click **"Remote Runtime"**. Devtools runs on port `6000`:
 
 ![](https://files.slack.com/files-pri/T03955LHZ-F0HUUR92M/screen_shot_2016-01-07_at_11.46.32_.png?pub_secret=552cb1c03f)
-
-# Questions?
-
-Add them here:
-
-- YOUR QUESTION
