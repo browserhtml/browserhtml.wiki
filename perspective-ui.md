@@ -6,14 +6,13 @@ Images:
 - [02](https://slack-files.com/T03955LHZ-F0G9F37J5-c67a0726a5)
 - [03](https://slack-files.com/T03955LHZ-F0G9G45DE-3e9e0115ef)
 
-## Design principles
+## Design goals
 
-- Give the window back to the web. Websites should be able to 
-- Radically simplify the browser
-
-## Hypothesis
-
-@TODO gather together design principles, hypothesis, etc from other documents.
+- The web should feel native.
+- **Give the window back to the web.** Web pages shouldn't have to compete with browser controls for art direction. Let's get out of the way and let the web shine.
+- **Everything is a search.**
+- **Less but better.**
+- **You shouldn't have to worry about organizing or managing tabs while you browse.** Tabs should scale from 1 to 100 without breaking a sweat.
 
 ## Modes
 
