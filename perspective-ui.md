@@ -8,7 +8,7 @@ Images:
 
 ## Design goals
 
-- The web should feel native.
+- **The web should feel native.**
 - **Give the window back to the web.** Web pages shouldn't have to compete with browser controls for art direction. Let's get out of the way and let the web shine.
 - **Everything is a search.**
 - **Less but better.**
