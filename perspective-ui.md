@@ -10,9 +10,10 @@ Images:
 
 - **The web should feel native.**
 - **Give the window back to the web.** Web pages shouldn't have to compete with browser controls for art direction. Let's get out of the way and let the web shine.
-- **Everything is a search.**
+- **Conversations over command lines**: URLs are the defining interaction of the web, but they aren't very friendly. Let's make them easy to use. The location bar should be smart and forgiving. Type `htps:\\`? no problem. We can figure it out. 
+- **Everything is a search.** The location bar is the interface to the web. Every feature and command should have a location and interact with search.
 - **Less but better.**
-- **You shouldn't have to worry about organizing or managing tabs while you browse.** Tabs should scale from 1 to 100 without breaking a sweat.
+- **You shouldn't have to worry about pruning tabs while you browse.** You should never have to feel anxiety about tab explosions. You shouldn't have to close tabs just to keep things manageable.
 
 ## Modes
 
