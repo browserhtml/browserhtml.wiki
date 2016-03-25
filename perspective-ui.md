@@ -10,15 +10,15 @@ Images:
 
 - Treat everything as a hypothesis to be tested.
 - Build prototypes to cheaply validate hypotheses. Build the smallest thing that will validate your hypothesis.
-- Learn, then scale. Don't scale first, then learn the hard way that you built the wrong thing. If you scale before you figure out product fit, you'll end up burning through the resources you could have used to pivot.
-- Don’t design in your head. Design is not a set of logical propositions, but an iterative process of finding “goodness of fit”. What works in your head may not work in real life. What doesn’t work in your head may often work in real life. (This is especially true of complex systems like tabs, which have to be “lived in”).
-- Be pragmatic. The goal is not perfection, but continuous improvement.
+- Learn, then scale. Don't scale first, then learn the hard way that you built the wrong thing.
+- Don’t design in your head. Design is not a set of logical propositions, but an iterative process of finding a good fit. What works in your head may not work in real life. Conversely, what doesn’t work in your head may often work in real life. (This is especially true of complex systems like tabs, which have to be “lived in”).
+- Be pragmatic. The goal is not perfection, but continual improvement.
 - Iterate as quickly as possible.
 - Design around jobs-to-be-done, not features:
   - **Don’t**: add a feature just because “it’s something browsers have”.
   - **Don’t**: go for checklist feature-parity.
-  - **Do**: think about the context of the user and the jobs that they need done.
-  - Through years of user research on browsers, we have an idea of the needs people have. For example, instead of asking “do we need bookmarks?”, ask “what jobs are bookmarks supposed to do and what jobs do users actually need done?”. Some jobs we’ve identified from user research:
+  - **Do**: think about the context of the user and the jobs they are trying to get done.
+  - We have access to years of user research on browsers. This gives us insight into the goals people have, and how well/poorly current features fit those goals. For example, instead of asking “do we need bookmarks?”, ask “what jobs are bookmarks supposed to do and what jobs do users actually need done?”. Some jobs we’ve identified from user research:
     - “I go to this website all the time”. How can we pave the cowpaths?
     - “I need to file this away for later”. How can we make it easy to store and retrieve information on the web?
 - MAYA - Most Advanced Yet Acceptable.
