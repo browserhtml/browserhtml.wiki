@@ -14,24 +14,19 @@ Images:
 - Don’t design in your head. Design is not a set of logical propositions, but an iterative process of finding “goodness of fit”. What works in your head may not work in real life. What doesn’t work in your head may often work in real life. (This is especially true of complex systems like tabs, which have to be “lived in”).
 - Be pragmatic. The goal is not perfection, but continuous improvement.
 - Iterate as quickly as possible.
-
-Design around jobs-to-be-done, not features:
-
-- **Don’t**: add a feature just because “it’s something browsers have”.
-- **Don’t**: go for checklist feature-parity.
-- **Do**: think about the context of the user and the jobs that they need done.
-- Through years of user research on browsers, we have an idea of the needs people have. For example, instead of asking “do we need bookmarks?”, ask “what jobs are bookmarks supposed to do and what jobs do users actually need done?”. Some jobs we’ve identified from user research:
-  - “I go to this website all the time”. How can we pave the cowpaths?
-  - “I need to file this away for later”. How can we make it easy to store and retrieve information on the web?
-
-MAYA - Most Advanced Yet Acceptable.
+- Design around jobs-to-be-done, not features:
+  - **Don’t**: add a feature just because “it’s something browsers have”.
+  - **Don’t**: go for checklist feature-parity.
+  - **Do**: think about the context of the user and the jobs that they need done.
+  - Through years of user research on browsers, we have an idea of the needs people have. For example, instead of asking “do we need bookmarks?”, ask “what jobs are bookmarks supposed to do and what jobs do users actually need done?”. Some jobs we’ve identified from user research:
+    - “I go to this website all the time”. How can we pave the cowpaths?
+    - “I need to file this away for later”. How can we make it easy to store and retrieve information on the web?
+- MAYA - Most Advanced Yet Acceptable.
 
 ## Who is our user?
 
 - Our pilot audience is designers, front-end developers, engineers.
 - We design for our user, not for everyone.
-
----
 
 The design hypotheses of perspective-ui are:
 
