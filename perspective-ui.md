@@ -44,13 +44,15 @@ Hypothesis: web apps are at an immediate disadvantage with native, simply becaus
 
 ## Less, but better
 
-- Hypothesis: being a competitive browser for our audience isn't about features, but about being streamlined and unburdened of cruft.
+Hypothesis: being a competitive browser for our audience isn't about features, but about being streamlined and unburdened of cruft.
+
 - The main thing is not to lard up the user interface.
 - Our goal should not be to have many features, but to have very few features, each offering high impact.
 
 ## Everything has an address, everything is a search
 
-- Hypothesis: URLs are the web's unfair advantage but they're also difficult to use.
+Hypothesis: URLs are the web's unfair advantage but they're also difficult to use.
+
 - The ability to share anything by its address creates amazing emergent behaviors, like viral gifs and videos.
 - On the other hand, URLs are confusing and difficult to use. They're long, full of jargon and if you type one little letter wrong, the URL breaks.
 - Let's double down on the web's unfair advantage. Everything should have an address (including features in Browser.html itself).
@@ -58,7 +60,8 @@ Hypothesis: web apps are at an immediate disadvantage with native, simply becaus
 
 ## Fix tab explosions
 
-- Hypothesis: Mozilla user data shows the bulk of users have either 8 tabs or 100s. We think this is because the current tab UI breaks down after 8. Users will prune tabs to try to fit within the interface, but at a certain point, declare “tab bankruptcy”.
+Hypothesis: Mozilla user data shows the bulk of users have either 8 tabs or 100s. We think this is because the current tab UI breaks down after 8. Users will prune tabs to try to fit within the interface, but at a certain point, declare “tab bankruptcy”.
+
 - You should never have to feel anxiety over tab explosions.
 - You shouldn't have to prune tabs just to keep things manageable.
 - A vertical sidebar list is naturally scaleable UX paradigm. It leverages native scrolling, instead of strange overflow menus.
